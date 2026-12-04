@@ -1,4 +1,7 @@
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from build_paths import prototype as prototype_root
 from math import sin,cos,tau,sqrt
 from random import Random
 from mathutils import Vector
@@ -159,7 +162,7 @@ vec=n.new('ShaderNodeVectorMath')
 vec.operation='SCALE';vec.inputs[3].default_value=0.26
 l.new(pos,vec.inputs[0])
 texture=n.new('ShaderNodeTexImage')
-texture.image=bpy.data.images.load('D:/Theopneia/Mobile Game/Prototype/assets/regionmeadowdetail.webp',check_existing=True)
+texture.image=bpy.data.images.load(str(prototype_root / 'assets' / 'regionmeadowdetail.webp'),check_existing=True)
 texture.projection='BOX';texture.projection_blend=0.17
 l.new(vec.outputs[0],texture.inputs['Vector'])
 desat=n.new('ShaderNodeHueSaturation')

@@ -1,4 +1,7 @@
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from build_paths import prototype as prototype_root
 from math import sin,cos,exp,sqrt,pi,tau,atan2
 from random import Random
 from mathutils import Vector
@@ -6,7 +9,7 @@ import bpy
 import ast
 
 base=Path(__file__).resolve().parent
-assets=Path('D:/Theopneia/Mobile Game/Prototype/assets')
+assets=(prototype_root / 'assets')
 source=(base/'build-vault.py').read_text()
 exec(source[source.index('def reuse'):source.index("reuse('build.py'")])
 reuse('build.py',{'finish','prism','material','aim'})

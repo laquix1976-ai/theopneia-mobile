@@ -2,3 +2,11 @@
 *.glb filter=lfs diff=lfs merge=lfs -text
 *.fbx filter=lfs diff=lfs merge=lfs -text
 *.bin filter=lfs diff=lfs merge=lfs -text
+*.exr filter=lfs diff=lfs merge=lfs -text
+Artwork/Region/Terrain/atlas/region-nodes-atlas.png filter=lfs diff=lfs merge=lfs -text
+Artwork/Region/Terrain/plan/surface-3600.png filter=lfs diff=lfs merge=lfs -text
+Artwork/Region/Terrain/renders/beauty-frame.png filter=lfs diff=lfs merge=lfs -text
+Artwork/Region/Terrain/renders/city-attack-crop.png filter=lfs diff=lfs merge=lfs -text
+Artwork/Region/Terrain/renders/hero-region-plate.png filter=lfs diff=lfs merge=lfs -text
+Artwork/Region/Terrain/renders/region-cohesive.png filter=lfs diff=lfs merge=lfs -text
+Artwork/Region/Terrain/renders/region-vista.png filter=lfs diff=lfs merge=lfs -text

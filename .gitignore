@@ -4,3 +4,13 @@ city-save.next
 *.log
 *.blend1
 node_modules/
+*.zip
+*.exr.tmp
+*.key
+*.pem
+*.pfx
+*credentials*.json
+*paypal*secret*
+__pycache__/
+.cache/
+render-cache/

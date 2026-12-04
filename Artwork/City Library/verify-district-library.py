@@ -1,4 +1,7 @@
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from build_paths import prototype as prototype_root
 import json
 import re
 import struct
@@ -8,7 +11,7 @@ import numpy as np
 
 base=Path(__file__).resolve().parent
 starter=base.parent/'sanctum-facade-study'
-prototype=Path('D:/Theopneia/Mobile Game/Prototype/city.js')
+prototype=(prototype_root / 'city.js')
 js=prototype.read_text(encoding='utf-8')
 source=(starter/'review-weathering.py').read_text()
 old=(starter/'bleed-city-edges.py').read_text()

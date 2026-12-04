@@ -1,4 +1,7 @@
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from build_paths import prototype as prototype_root
 import struct
 import sys
 import zlib
@@ -8,7 +11,7 @@ import numpy as np
 base=Path(__file__).resolve().parent
 old=(base/'bleed-city-edges.py').read_text()
 exec(old[old.index('def chunk'):old.index('assert np.array_equal')])
-assets=Path('D:/Theopneia/Mobile Game/Prototype/assets')
+assets=(prototype_root / 'assets')
 
 def load(path):
     image=bpy.data.images.load(str(path),check_existing=False)

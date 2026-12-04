@@ -4,7 +4,11 @@ import math
 import runpy
 
 root = Path(__file__).resolve().parent
-helper = Path(r'C:/Users/leond/OneDrive/Documents/deepseek-harness/default-workspace/theopneia-renders/render_theopneia.py')
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from build_paths import render_helper
+helper = render_helper
 base = runpy.run_path(str(helper), run_name='theopneia_render_helpers')
 for src in sorted((root / 'source').glob('*.png')):
     target = root / 'png' / src.name

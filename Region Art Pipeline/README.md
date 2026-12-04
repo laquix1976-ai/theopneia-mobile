@@ -5,10 +5,10 @@ Open renders/region-terrain-pilot.blend to inspect the terrain and Rivergate wit
 Rebuild from this directory with Blender 4.5.17.
 
 ```powershell
-& 'D:/Tools/blender-4.5.17/blender-4.5.17-windows-x64/blender.exe' -b -t 6 --python-exit-code 1 --python build-region-terrain.py
+blender -b -t 6 --python-exit-code 1 --python build-region-terrain.py
 ```
 
-The script reads the river centerlines and terrain reservations from the sibling Prototype and loads the existing Rivergate Blender scene from the Theopneia outputs folder. It makes a four-tiles-per-sample state heightfield and a one-tile-per-sample local Rivergate patch, with a procedural fine surface texture. Rivers and lakes have separate water meshes. The Rivergate review renders the stronghold on the terrain using the same sun and projection as the state render. Existing browser assets are untouched.
+The script reads the river centerlines and terrain reservations from the sibling Prototype and loads the existing Rivergate Blender scene from the bundled Artwork model sources. It makes a four-tiles-per-sample state heightfield and a one-tile-per-sample local Rivergate patch, with a procedural fine surface texture. Rivers and lakes have separate water meshes. The Rivergate review renders the stronghold on the terrain using the same sun and projection as the state render. Existing browser assets are untouched.
 
 The pilot keeps the battle-scar layout from the planning map. Road geometry, woodland instancing, chunk streaming and individually baked lighting passes are still separate work. The projected coordinates let that work share one camera with future asset re-renders.
 
