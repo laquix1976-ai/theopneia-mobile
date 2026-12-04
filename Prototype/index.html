@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theopneia: Realm of Living Waters</title>
+<link rel="stylesheet" href="/city.css?v=sanctum-slice">
+<script src="/public/pixi.js" defer></script>
+<script src="/city.js?v=sanctum-slice" type="module"></script>
+<link rel="stylesheet" href="/region.css">
+<script src="/region.js" type="module"></script>
+</head>
+<body>
+<header>
+ <div><span class="brand">THEOPNEIA</span><h1>Realm of Living Waters</h1></div>
+ <button id="view-switch" type="button">Region</button>
+ <div id="supplies" aria-label="City supplies"></div>
+</header>
+<main id="city" aria-label="Sanctum Core courtyard"><canvas id="terrain" aria-hidden="true"></canvas><div id="scene"></div><div id="sanctum-light" aria-hidden="true" hidden></div><div id="plots"></div></main>
+<section id="region" aria-label="Region map" hidden>
+ <canvas id="region-map" tabindex="0" aria-label="Region map. Arrow keys pan. Plus and minus zoom."></canvas>
+ <div id="region-tools" aria-label="Map controls">
+  <button id="region-in" aria-label="Zoom in">+</button>
+  <button id="region-out" aria-label="Zoom out">−</button>
+  <button id="region-plan-toggle" aria-pressed="false">Grid</button>
+  <button id="region-overview">Overview</button>
+  <button id="region-rivergate" hidden>Rivergate</button>
+  <button id="region-home">My City</button>
+ </div>
+ <output id="region-reading"></output>
+ <details id="region-plan-tools" hidden>
+  <summary>Map layers</summary>
+  <form id="region-jump">
+   <label>X <input name="x" type="number" min="0" max="1199" required></label>
+   <label>Y <input name="y" type="number" min="0" max="1199" required></label>
+   <button>Go</button>
+  </form>
+  <div id="region-plan-layers"><label><input id="region-plan-art" type="checkbox"> Region artwork</label><label><input id="region-plan-tile-grid" type="checkbox"> Tile grid</label></div>
+ </details>
+</section>
+<p id="status" role="status">Loading city…</p>
+<section id="detail" aria-label="Selected building" hidden>
+ <button id="close" aria-label="Close building details">×</button>
+ <h2 id="name"></h2><p id="description"></p><p id="cost"></p><p id="requirements" hidden></p><button id="build"></button>
+</section>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

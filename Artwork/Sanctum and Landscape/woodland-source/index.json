@@ -1,0 +1,202 @@
+[
+  {
+    "file": "oak-1.exr",
+    "species": "Oak",
+    "size": [
+      512,
+      512
+    ],
+    "image": "oak-1.png",
+    "anchorUVTopLeft": [
+      0.5000028014183044,
+      0.772060364484787
+    ],
+    "rootDepth": 65.09491729736328,
+    "orthoScale": 4.047698974609375,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "oak-2.exr",
+    "species": "Oak",
+    "size": [
+      512,
+      512
+    ],
+    "image": "oak-2.png",
+    "anchorUVTopLeft": [
+      0.5000027418136597,
+      0.772060364484787
+    ],
+    "rootDepth": 65.10293579101562,
+    "orthoScale": 4.093194484710693,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "ash-1.exr",
+    "species": "Ash",
+    "size": [
+      512,
+      512
+    ],
+    "image": "ash-1.png",
+    "anchorUVTopLeft": [
+      0.5000029802322388,
+      0.7720606923103333
+    ],
+    "rootDepth": 65.07701873779297,
+    "orthoScale": 3.9461302757263184,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "ash-2.exr",
+    "species": "Ash",
+    "size": [
+      512,
+      512
+    ],
+    "image": "ash-2.png",
+    "anchorUVTopLeft": [
+      0.5000028014183044,
+      0.7720600068569183
+    ],
+    "rootDepth": 65.10563659667969,
+    "orthoScale": 4.1084980964660645,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "spruce-1.exr",
+    "species": "Spruce",
+    "size": [
+      512,
+      512
+    ],
+    "image": "spruce-1.png",
+    "anchorUVTopLeft": [
+      0.5000021457672119,
+      0.7720595598220825
+    ],
+    "rootDepth": 65.29330444335938,
+    "orthoScale": 5.173542499542236,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "spruce-2.exr",
+    "species": "Spruce",
+    "size": [
+      512,
+      512
+    ],
+    "image": "spruce-2.png",
+    "anchorUVTopLeft": [
+      0.5000021457672119,
+      0.7720595598220825
+    ],
+    "rootDepth": 65.31340789794922,
+    "orthoScale": 5.287603378295898,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "autumn-oak-1.exr",
+    "species": "Autumn oak",
+    "size": [
+      512,
+      512
+    ],
+    "image": "autumn-oak-1.png",
+    "anchorUVTopLeft": [
+      0.5000028610229492,
+      0.7720607072114944
+    ],
+    "rootDepth": 65.05609130859375,
+    "orthoScale": 3.827359199523926,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "autumn-oak-2.exr",
+    "species": "Autumn oak",
+    "size": [
+      512,
+      512
+    ],
+    "image": "autumn-oak-2.png",
+    "anchorUVTopLeft": [
+      0.5000025033950806,
+      0.7684168815612793
+    ],
+    "rootDepth": 65.14472198486328,
+    "orthoScale": 4.389108657836914,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "understory-1.exr",
+    "species": "Understory",
+    "size": [
+      512,
+      512
+    ],
+    "image": "understory-1.png",
+    "anchorUVTopLeft": [
+      0.5000049471855164,
+      0.6902904808521271
+    ],
+    "rootDepth": 64.66077423095703,
+    "orthoScale": 2.264570951461792,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  },
+  {
+    "file": "understory-2.exr",
+    "species": "Understory",
+    "size": [
+      512,
+      512
+    ],
+    "image": "understory-2.png",
+    "anchorUVTopLeft": [
+      0.5000049471855164,
+      0.6945416033267975
+    ],
+    "rootDepth": 64.66259002685547,
+    "orthoScale": 2.2295150756835938,
+    "channels": [
+      "Combined",
+      "Normal",
+      "Depth"
+    ]
+  }
+]

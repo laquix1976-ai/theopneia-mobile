@@ -1,0 +1,48 @@
+{
+  "textureSize": [
+    2048,
+    2048
+  ],
+  "footprintCenterWorldXYZ": [
+    0.0,
+    9.0,
+    -0.6499999761581421
+  ],
+  "anchorUVTopLeft": [
+    0.5139824151992798,
+    0.693360298871994
+  ],
+  "cameraDepthAtAnchor": 70.8012466430664,
+  "cameraWorldMatrix": [
+    [
+      0.7772448062896729,
+      -0.34067240357398987,
+      0.5289922952651978,
+      34.0
+    ],
+    [
+      0.6291983127593994,
+      0.42083051800727844,
+      -0.6534608602523804,
+      -34.0
+    ],
+    [
+      -3.3515739517042675e-08,
+      0.8407401442527771,
+      0.5414388179779053,
+      45.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "orthographicScale": 45.0,
+  "source": "sanctum-city-source.exr",
+  "shadowSource": "sanctum-ground-shadow-source.exr",
+  "preview": "sanctum-city-edge-bleed.png",
+  "emissionNote": "The Emit pass contains material emission. Portal area light spill is in the beauty pass.",
+  "runtimeStatus": "Offline source assets only. Runtime depth packing, shadow conversion, texture loading and shaders are pending."
+}

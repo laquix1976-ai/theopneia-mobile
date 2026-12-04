@@ -1,0 +1,41 @@
+{
+  "blender": "4.5.17",
+  "pitch": 49,
+  "yaw": 45,
+  "sunAzimuth": 135,
+  "sunElevation": 57,
+  "reviewCenter": [
+    385,
+    600
+  ],
+  "reviewWidth": 136,
+  "outputPixels": 1024,
+  "palette": {
+    "outer": [
+      0.27,
+      0.36,
+      0.13
+    ],
+    "middle": [
+      0.34,
+      0.43,
+      0.16
+    ],
+    "inner": [
+      0.38,
+      0.46,
+      0.18
+    ],
+    "scar": [
+      0.25,
+      0.17,
+      0.11
+    ],
+    "water": [
+      0.055,
+      0.19,
+      0.18
+    ]
+  },
+  "rivergateScene": "../Artwork/Region/Model Sources/rivergate-region-camera.blend"
+}

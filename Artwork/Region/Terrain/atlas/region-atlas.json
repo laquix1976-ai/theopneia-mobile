@@ -1,0 +1,522 @@
+{
+  "woodland-grove": {
+    "file": "assets/woodland-grove.png",
+    "lod_files": [
+      "assets/woodland-grove@512.png",
+      "assets/woodland-grove@256.png"
+    ],
+    "role": "wood resource site / natural woodland",
+    "canvas_px": [
+      1024,
+      1024
+    ],
+    "content_px": [
+      923,
+      746
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\painted-v1\\node-wood.png",
+    "source_rel": "assets/painted-v1/node-wood.png",
+    "source_px": [
+      1424,
+      1105
+    ],
+    "trimmed_px": [
+      1284,
+      1038
+    ],
+    "canvas_scale": 0.7191,
+    "scale_note": "content_px = trimmed_px x canvas_scale (trim happens before scaling)",
+    "pivot_px": [
+      512,
+      984
+    ],
+    "pivot_normalised": [
+      0.5,
+      0.960938
+    ],
+    "pivot_meaning": "ground-contact point, bottom centre of the canvas",
+    "world_width_tiles": 2.4,
+    "world_height_tiles": 1.94,
+    "alpha": {
+      "alpha_components": 117,
+      "dark_edge_px": 25879
+    },
+    "atlas": {
+      "file": "atlas/region-nodes-atlas.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 1024,
+        "padding": 8,
+        "content": [
+          1008,
+          1008
+        ],
+        "content_offset": [
+          8,
+          8
+        ]
+      },
+      "pivot_in_atlas_px": [
+        520,
+        992
+      ]
+    }
+  },
+  "quarry-site": {
+    "file": "assets/quarry-site.png",
+    "lod_files": [
+      "assets/quarry-site@512.png",
+      "assets/quarry-site@256.png"
+    ],
+    "role": "stone resource site",
+    "canvas_px": [
+      1024,
+      1024
+    ],
+    "content_px": [
+      989,
+      653
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\painted-v1\\node-stone.png",
+    "source_rel": "assets/painted-v1/node-stone.png",
+    "source_px": [
+      1536,
+      1024
+    ],
+    "trimmed_px": [
+      1484,
+      979
+    ],
+    "canvas_scale": 0.6667,
+    "scale_note": "content_px = trimmed_px x canvas_scale (trim happens before scaling)",
+    "pivot_px": [
+      512,
+      984
+    ],
+    "pivot_normalised": [
+      0.5,
+      0.960938
+    ],
+    "pivot_meaning": "ground-contact point, bottom centre of the canvas",
+    "world_width_tiles": 1.8,
+    "world_height_tiles": 1.188,
+    "alpha": {
+      "alpha_components": 16,
+      "dark_edge_px": 9270
+    },
+    "atlas": {
+      "file": "atlas/region-nodes-atlas.png",
+      "rect": {
+        "x": 1024,
+        "y": 0,
+        "w": 1024,
+        "h": 1024,
+        "padding": 8,
+        "content": [
+          1008,
+          1008
+        ],
+        "content_offset": [
+          8,
+          8
+        ]
+      },
+      "pivot_in_atlas_px": [
+        1544,
+        992
+      ]
+    }
+  },
+  "iron-vein": {
+    "file": "assets/iron-vein.png",
+    "lod_files": [
+      "assets/iron-vein@512.png",
+      "assets/iron-vein@256.png"
+    ],
+    "role": "iron resource site",
+    "canvas_px": [
+      1024,
+      1024
+    ],
+    "content_px": [
+      976,
+      643
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\painted-v1\\node-iron.png",
+    "source_rel": "assets/painted-v1/node-iron.png",
+    "source_px": [
+      1536,
+      1024
+    ],
+    "trimmed_px": [
+      1464,
+      965
+    ],
+    "canvas_scale": 0.6667,
+    "scale_note": "content_px = trimmed_px x canvas_scale (trim happens before scaling)",
+    "pivot_px": [
+      512,
+      984
+    ],
+    "pivot_normalised": [
+      0.5,
+      0.960938
+    ],
+    "pivot_meaning": "ground-contact point, bottom centre of the canvas",
+    "world_width_tiles": 1.8,
+    "world_height_tiles": 1.186,
+    "alpha": {
+      "alpha_components": 15,
+      "dark_edge_px": 8060
+    },
+    "atlas": {
+      "file": "atlas/region-nodes-atlas.png",
+      "rect": {
+        "x": 0,
+        "y": 1024,
+        "w": 1024,
+        "h": 1024,
+        "padding": 8,
+        "content": [
+          1008,
+          1008
+        ],
+        "content_offset": [
+          8,
+          8
+        ]
+      },
+      "pivot_in_atlas_px": [
+        520,
+        2016
+      ]
+    }
+  },
+  "provision-pond": {
+    "file": "assets/provision-pond.png",
+    "lod_files": [
+      "assets/provision-pond@512.png",
+      "assets/provision-pond@256.png"
+    ],
+    "role": "food resource site",
+    "canvas_px": [
+      1024,
+      1024
+    ],
+    "content_px": [
+      1015,
+      637
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\painted-v1\\node-food.png",
+    "source_rel": "assets/painted-v1/node-food.png",
+    "source_px": [
+      1536,
+      1024
+    ],
+    "trimmed_px": [
+      1522,
+      956
+    ],
+    "canvas_scale": 0.6667,
+    "scale_note": "content_px = trimmed_px x canvas_scale (trim happens before scaling)",
+    "pivot_px": [
+      512,
+      984
+    ],
+    "pivot_normalised": [
+      0.5,
+      0.960938
+    ],
+    "pivot_meaning": "ground-contact point, bottom centre of the canvas",
+    "world_width_tiles": 1.6,
+    "world_height_tiles": 1.004,
+    "alpha": {
+      "alpha_components": 34,
+      "dark_edge_px": 13584
+    },
+    "atlas": {
+      "file": "atlas/region-nodes-atlas.png",
+      "rect": {
+        "x": 1024,
+        "y": 1024,
+        "w": 1024,
+        "h": 1024,
+        "padding": 8,
+        "content": [
+          1008,
+          1008
+        ],
+        "content_offset": [
+          8,
+          8
+        ]
+      },
+      "pivot_in_atlas_px": [
+        1544,
+        2016
+      ]
+    }
+  },
+  "meadow-ground": {
+    "file": "assets/meadow-ground.png",
+    "lod_files": [
+      "assets/meadow-ground@512.png",
+      "assets/meadow-ground@256.png"
+    ],
+    "role": "seamless meadow ground texture (opaque)",
+    "canvas_px": [
+      1024,
+      1024
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\region-painted\\meadow.png",
+    "source_rel": "assets/region-painted/meadow.png",
+    "source_px": [
+      1254,
+      1254
+    ],
+    "tiling": "repeats; measured edge delta lr=19.7 tb=20.2 (0-255) - not guaranteed seamless, see renders/meadow-tiling-check.jpg",
+    "pivot_px": null
+  },
+  "meadow-patch": {
+    "file": "assets/meadow-patch.png",
+    "role": "feathered meadow decal (transparent edges)",
+    "atlas": null,
+    "atlas_note": "standalone decal, not packed: it is a full 1024 field and atlasing it would waste a cell",
+    "canvas_px": [
+      1024,
+      1024
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\region-painted\\meadow.png",
+    "source_rel": "assets/region-painted/meadow.png",
+    "pivot_px": [
+      512,
+      512
+    ],
+    "pivot_normalised": [
+      0.5,
+      0.5
+    ],
+    "pivot_meaning": "centre of the decal"
+  },
+  "context-forest": {
+    "file": "assets/context-forest.png",
+    "role": "woodland context tile, atlas top-left",
+    "content_px": [
+      603,
+      590
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\region-painted\\terrain-atlas.png",
+    "source_rel": "assets/region-painted/terrain-atlas.png",
+    "source_quadrant": [
+      0,
+      0
+    ],
+    "pivot_px": [
+      301,
+      590
+    ],
+    "pivot_normalised": [
+      0.499171,
+      1.0
+    ],
+    "pivot_meaning": "ground-contact point, bottom centre",
+    "alpha": {
+      "alpha_components": 54,
+      "dark_edge_px": 155
+    },
+    "atlas": {
+      "file": "atlas/context-atlas.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640,
+        "padding": 8,
+        "content": [
+          603,
+          590
+        ],
+        "content_offset": [
+          18,
+          42
+        ]
+      },
+      "pivot_in_atlas_px": [
+        319,
+        632
+      ]
+    }
+  },
+  "context-hills": {
+    "file": "assets/context-hills.png",
+    "role": "hills context tile, atlas top-right",
+    "content_px": [
+      604,
+      496
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\region-painted\\terrain-atlas.png",
+    "source_rel": "assets/region-painted/terrain-atlas.png",
+    "source_quadrant": [
+      1,
+      0
+    ],
+    "pivot_px": [
+      302,
+      496
+    ],
+    "pivot_normalised": [
+      0.5,
+      1.0
+    ],
+    "pivot_meaning": "ground-contact point, bottom centre",
+    "alpha": {
+      "alpha_components": 31,
+      "dark_edge_px": 6
+    },
+    "atlas": {
+      "file": "atlas/context-atlas.png",
+      "rect": {
+        "x": 640,
+        "y": 0,
+        "w": 640,
+        "h": 640,
+        "padding": 8,
+        "content": [
+          604,
+          496
+        ],
+        "content_offset": [
+          18,
+          136
+        ]
+      },
+      "pivot_in_atlas_px": [
+        960,
+        632
+      ]
+    }
+  },
+  "context-mountains": {
+    "file": "assets/context-mountains.png",
+    "role": "mountains context tile, atlas bottom-left",
+    "content_px": [
+      613,
+      573
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\region-painted\\terrain-atlas.png",
+    "source_rel": "assets/region-painted/terrain-atlas.png",
+    "source_quadrant": [
+      0,
+      1
+    ],
+    "pivot_px": [
+      306,
+      573
+    ],
+    "pivot_normalised": [
+      0.499184,
+      1.0
+    ],
+    "pivot_meaning": "ground-contact point, bottom centre",
+    "alpha": {
+      "alpha_components": 30,
+      "dark_edge_px": 10
+    },
+    "atlas": {
+      "file": "atlas/context-atlas.png",
+      "rect": {
+        "x": 0,
+        "y": 640,
+        "w": 640,
+        "h": 640,
+        "padding": 8,
+        "content": [
+          613,
+          573
+        ],
+        "content_offset": [
+          13,
+          59
+        ]
+      },
+      "pivot_in_atlas_px": [
+        319,
+        1272
+      ]
+    }
+  },
+  "context-spring": {
+    "file": "assets/context-spring.png",
+    "role": "spring context tile, atlas bottom-right",
+    "content_px": [
+      550,
+      505
+    ],
+    "source": "D:\\Theopneia\\outputs\\theopneia-city-preview\\assets\\region-painted\\terrain-atlas.png",
+    "source_rel": "assets/region-painted/terrain-atlas.png",
+    "source_quadrant": [
+      1,
+      1
+    ],
+    "pivot_px": [
+      275,
+      505
+    ],
+    "pivot_normalised": [
+      0.5,
+      1.0
+    ],
+    "pivot_meaning": "ground-contact point, bottom centre",
+    "alpha": {
+      "alpha_components": 30,
+      "dark_edge_px": 9
+    },
+    "atlas": {
+      "file": "atlas/context-atlas.png",
+      "rect": {
+        "x": 640,
+        "y": 640,
+        "w": 640,
+        "h": 640,
+        "padding": 8,
+        "content": [
+          550,
+          505
+        ],
+        "content_offset": [
+          45,
+          127
+        ]
+      },
+      "pivot_in_atlas_px": [
+        960,
+        1272
+      ]
+    }
+  },
+  "_atlas": {
+    "region-nodes-atlas.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "cell": 1024,
+      "cols": 2,
+      "rows": 2
+    },
+    "context-atlas.png": {
+      "size": [
+        1280,
+        1280
+      ],
+      "cell": 640,
+      "cols": 2,
+      "rows": 2
+    },
+    "revision": 3,
+    "anchor_convention": "nodes and context: bottom-centre ground contact; meadow-patch: centre",
+    "alpha": "straight (non-premultiplied) RGBA, 8-bit per channel"
+  }
+}

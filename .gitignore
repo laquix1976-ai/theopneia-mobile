@@ -1,0 +1,6 @@
+city-save.json
+city-save.next
+.env*
+*.log
+*.blend1
+node_modules/

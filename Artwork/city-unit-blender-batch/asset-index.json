@@ -1,0 +1,85 @@
+{
+  "troops": [
+    {
+      "id": "judicator",
+      "role": "Infantry",
+      "portrait": "portraits/judicator.webp"
+    },
+    {
+      "id": "pathkeeper",
+      "role": "Archer",
+      "portrait": "portraits/pathkeeper.webp"
+    },
+    {
+      "id": "thornsentinel",
+      "role": "Lancer",
+      "portrait": "portraits/thornsentinel.webp"
+    }
+  ],
+  "creatureActions": {
+    "nephilim-walk-left": {
+      "file": "animations/nephilim-walk-left.webp",
+      "columns": 5,
+      "rows": 5,
+      "activeRow": 0,
+      "frames": 5,
+      "fps": 12
+    },
+    "nephilim-walk-right": {
+      "file": "animations/nephilim-walk-right.webp",
+      "columns": 5,
+      "rows": 5,
+      "activeRow": 0,
+      "frames": 5,
+      "fps": 12
+    },
+    "nephilim-attack-left": {
+      "file": "animations/nephilim-attack-left.webp",
+      "columns": 5,
+      "rows": 5,
+      "activeRow": 0,
+      "frames": 5,
+      "fps": 12
+    },
+    "nephilim-attack-right": {
+      "file": "animations/nephilim-attack-right.webp",
+      "columns": 5,
+      "rows": 5,
+      "activeRow": 0,
+      "frames": 5,
+      "fps": 12
+    },
+    "lahmi-walk-left": {
+      "file": "animations/lahmi-walk-left.webp",
+      "columns": 5,
+      "rows": 5,
+      "activeRow": 0,
+      "frames": 5,
+      "fps": 12
+    },
+    "lahmi-walk-right": {
+      "file": "animations/lahmi-walk-right.webp",
+      "columns": 5,
+      "rows": 5,
+      "activeRow": 0,
+      "frames": 5,
+      "fps": 12
+    },
+    "lahmi-attack-left": {
+      "file": "animations/lahmi-attack-left.webp",
+      "columns": 5,
+      "rows": 5,
+      "activeRow": 0,
+      "frames": 5,
+      "fps": 12
+    },
+    "lahmi-attack-right": {
+      "file": "animations/lahmi-attack-right.webp",
+      "columns": 5,
+      "rows": 5,
+      "activeRow": 0,
+      "frames": 5,
+      "fps": 12
+    }
+  }
+}

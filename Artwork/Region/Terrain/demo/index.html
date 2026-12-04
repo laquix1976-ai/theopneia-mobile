@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Theopneia region demo</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #12140f; color: #e8e2d4;
+         font: 14px/1.5 "Segoe UI", system-ui, sans-serif; overflow: hidden; }
+  html,body { height:100%; } canvas { position:fixed; inset:0; width:100vw; height:100vh; }
+  .hud { position: fixed; left: 18px; bottom: 16px; background: rgba(12,14,11,.72);
+         border: 1px solid #2c3128; border-radius: 8px; padding: 10px 14px;
+         font-size: 12px; line-height: 1.7; color: #b9bfae; pointer-events: none; }
+  .hud b { color: #f0ead6; font-weight: 600; }
+  .hud kbd { background: #20251c; border: 1px solid #363c30; border-radius: 4px;
+             padding: 0 5px; color: #dfe6d4; }
+</style>
+<canvas id="view" width="1280" height="720"></canvas>
+<div class="hud">
+  <b>Drag</b> pan &nbsp;·&nbsp; <b>Wheel</b> zoom &nbsp;·&nbsp; city: <b id="state">idle</b> &nbsp;·&nbsp;
+  <kbd>Space</kbd> Lahmi walk / attack &nbsp;·&nbsp;
+  <kbd>C</kbd> city state &nbsp;·&nbsp; <kbd>F</kbd> fog &nbsp;·&nbsp; <kbd>G</kbd> god rays
+</div>
+<script src="demo.js"></script>
+</html>

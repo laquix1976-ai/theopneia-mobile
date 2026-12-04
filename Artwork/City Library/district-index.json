@@ -1,0 +1,408 @@
+[
+  {
+    "id": "quarry",
+    "name": "Quarry of Resolve",
+    "image": "quarry.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "ironworks",
+    "name": "Crucible Vein",
+    "image": "ironworks.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "hunters",
+    "name": "Harvest Grove",
+    "image": "hunters.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "cookhouse",
+    "name": "House of Bread",
+    "image": "cookhouse.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "shelter",
+    "name": "Hearthstead",
+    "image": "shelter.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "secondShelter",
+    "name": "Hearthstead II",
+    "image": "secondShelter.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "infirmary",
+    "name": "House of Mercy",
+    "image": "infirmary.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "hospital",
+    "name": "Mercy Ward",
+    "image": "hospital.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000000596046448,
+      0.637610137462616
+    ]
+  },
+  {
+    "id": "infantry",
+    "name": "Judicator Hall",
+    "image": "infantry.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5,
+      0.6628347933292389
+    ]
+  },
+  {
+    "id": "archers",
+    "name": "Pathkeeper Hall",
+    "image": "archers.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "lancers",
+    "name": "Thornsentinel Hall",
+    "image": "lancers.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "command",
+    "name": "Citadel of the Covenant",
+    "image": "command.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.4999998211860657,
+      0.6867673695087433
+    ]
+  },
+  {
+    "id": "embassy",
+    "name": "Alliance Hall of Communion",
+    "image": "embassy.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.4999998211860657,
+      0.6169848442077637
+    ]
+  },
+  {
+    "id": "academy",
+    "name": "War College",
+    "image": "academy.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "heroes",
+    "name": "Hall of the Faithful",
+    "image": "heroes.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "arena",
+    "name": "Arena of Valor",
+    "image": "arena.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000000596046448,
+      0.4901716709136963
+    ]
+  },
+  {
+    "id": "watch",
+    "name": "Watchtower of Vigil",
+    "image": "watch.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5,
+      0.7314858436584473
+    ]
+  },
+  {
+    "id": "gate",
+    "name": "Bulwark of Light",
+    "image": "gate.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5,
+      0.622908890247345
+    ]
+  },
+  {
+    "id": "scout",
+    "name": "Windwatcher Lodge",
+    "image": "scout.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "steward",
+    "name": "Steward’s Manse",
+    "image": "steward.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "enlist",
+    "name": "Chamber of Arms",
+    "image": "enlist.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "alaunt",
+    "name": "Kennels of the Good Shepherd",
+    "image": "alaunt.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "monument",
+    "name": "Memorial of the Faithful",
+    "image": "monument.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "tavern",
+    "name": "Pilgrim’s Rest",
+    "image": "tavern.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "fishing",
+    "name": "Fisher’s Landing",
+    "image": "fishing.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "market",
+    "name": "Hall of Exchange",
+    "image": "market.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000000596046448,
+      0.5097524523735046
+    ]
+  },
+  {
+    "id": "spring",
+    "name": "Spring of Provision",
+    "image": "spring.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "foundry",
+    "name": "Refiner’s Kiln",
+    "image": "foundry.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  },
+  {
+    "id": "waracademy",
+    "name": "Pillar of Mysteries",
+    "image": "waracademy.png",
+    "footprintAnchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorUVTopLeft": [
+      0.5000006556510925,
+      0.5962688624858856
+    ]
+  }
+]

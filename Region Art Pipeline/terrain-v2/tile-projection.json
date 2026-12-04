@@ -1,0 +1,23 @@
+{
+  "pixelsPerTileBasis": [
+    [
+      30.1693,
+      22.7696
+    ],
+    [
+      -30.1706,
+      22.7696
+    ]
+  ],
+  "origin": [
+    512.0013,
+    512.0006
+  ],
+  "referenceOrthoWidth": 24,
+  "pitch": 49,
+  "yaw": 45,
+  "rivergateFootprint": [
+    8,
+    8
+  ]
+}

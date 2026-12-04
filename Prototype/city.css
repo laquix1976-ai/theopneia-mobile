@@ -1,0 +1,49 @@
+:root{color-scheme:dark;font-family:Georgia,serif;background:#141c17;color:#fff3d5}
+*{box-sizing:border-box} body{margin:0;overflow:hidden}
+header{position:absolute;z-index:2;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px clamp(12px,3vw,32px);background:linear-gradient(#142019ef,#1420199c);border-bottom:1px solid #d1aa6555}
+.brand{font:700 12px system-ui;letter-spacing:.24em;color:#e5bd78} h1{font-size:clamp(18px,3vw,29px);margin:2px 0 0}
+#supplies{font:600 13px system-ui;text-align:right;white-space:pre-line}
+main,#scene,#plots{position:absolute;inset:0} main{touch-action:none;overflow:hidden} canvas{display:block}
+#plots{pointer-events:none}.plot{pointer-events:auto;position:absolute;transform:translate(-50%,-50%);min-height:44px;min-width:60px;border:1px solid #d9b477aa;background:#141c17ed;padding:5px 10px;box-shadow:0 2px 10px #0007;color:#fff3d5;border-radius:6px;cursor:pointer;font:600 13px system-ui}
+.plot[data-empty=true]{border:2px dashed #f2cc85;background:#2b3020}.plot[aria-pressed=true]{outline:2px solid #ffe2a4} button:focus-visible{outline:2px solid white;outline-offset:2px}
+#status{position:absolute;bottom:6px;left:12px;margin:0;background:#111a13e8;border-radius:4px;padding:7px 10px;font:13px system-ui;pointer-events:none}
+#detail{position:absolute;z-index:3;right:16px;bottom:16px;width:min(340px,calc(100% - 32px));padding:17px 18px;border:1px solid #d1aa65a0;border-radius:10px;background:#1c2b22f5;box-shadow:0 8px 28px #0008}
+#detail h2{margin:0 32px 6px 0} #detail p{font:14px system-ui;margin:7px 0 12px}
+#close{position:absolute;right:5px;top:5px;min-height:44px;min-width:44px;background:transparent;border:0;color:inherit;font-size:25px;cursor:pointer}
+#build{min-height:44px;width:100%;border:0;border-radius:4px;background:#e5bd78;color:#241c0f;font:700 15px system-ui;cursor:pointer}
+#build:disabled{opacity:.65;cursor:default}
+@media(max-width:600px){#detail{right:8px;bottom:8px;width:calc(100% - 16px)}#supplies{font-size:11px}.plot{font-size:12px}}
+
+main{background:#65784a url('/assets/ground.webp') center/850px auto}
+#terrain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.city-post {
+ position: absolute;
+ inset: 0;
+ pointer-events: none;
+ background:
+   radial-gradient(ellipse at center, transparent 44%, rgb(13 20 25 / var(--city-vignette))),
+   linear-gradient(var(--city-tint), var(--city-tint));
+}
+header{background:linear-gradient(#1c261ef5,#1b261ede);border-bottom:1px solid #bf9f6577}
+.plot{display:flex;align-items:flex-end;justify-content:center;padding:0 0 1px;min-width:0;background:transparent;border:0;box-shadow:none;border-radius:12px;font-size:12px;line-height:1.1;text-shadow:0 1px 2px #10190e,0 0 4px #10190e,0 0 8px #10190e}
+.plot[aria-pressed=true]{outline:1px solid #ffe2a4aa;background:#ffe2a410}
+.plot[data-empty=true]{align-items:center;background:#29231992;border:1px dashed #e5c985}
+@media(max-width:600px){.plot{font-size:11px}.plot[data-empty=true]{font-size:12px}}
+[data-art=true] .plot{color:transparent;text-shadow:none}[data-art=true] .plot[data-empty=true]{background:transparent;border-color:transparent}
+@media(max-width:600px){header{align-items:flex-start;flex-direction:column;gap:4px;padding-block:10px}#supplies{text-align:left;white-space:normal;font-size:11px}}
+
+
+.plot{inset:0 auto auto 0}
+.plot-plate{position:relative;display:flex;align-items:center;gap:5px;width:max-content;max-width:calc(100% + 16px);padding:4px 5px 4px 7px;border:1px solid #ae905c99;border-radius:5px;background:#1c261eee;color:#fff3d5;line-height:1.14;text-shadow:none;box-shadow:0 2px 6px #121a1388}
+.plot-level{padding:2px 4px;border-radius:3px;background:#e5bd78;color:#332815;font-size:10px;flex:none}
+.plot progress{position:absolute;inset:auto 3px -5px;width:calc(100% - 6px);height:4px;accent-color:#e5bd78}
+.plot[data-empty=true]{min-width:105px}
+[data-art=true] .plot-plate{visibility:hidden}
+.plot[data-empty=true]{background:transparent;border:0}
+.plot[data-planned=true] .plot-plate{font-size:10px;background:#25271fd9}.plot[data-planned=true]{min-width:76px}#build[hidden]{display:none}
+main[data-painted=true]{background:#6f7152}
+#sanctum-light{position:absolute;top:0;left:0;width:126px;height:92px;transform-origin:center;pointer-events:none;background:radial-gradient(ellipse at 48% 70%,#ffc36c25,transparent 65%);mix-blend-mode:screen;animation:sanctum-glow 5s ease-in-out infinite alternate}
+@keyframes sanctum-glow{from{opacity:.4}to{opacity:.95}}
+[data-sanctum]~#detail{background:linear-gradient(150deg,#273227,#151f1a);border-color:#b9955d}
+[data-sanctum]~#detail #requirements{color:#ffdb9d}
+@media(prefers-reduced-motion:reduce){#sanctum-light{animation:none;opacity:.7}}

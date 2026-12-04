@@ -1,0 +1,145 @@
+{
+  "blender_units_per_tile": 1,
+  "models": [
+    {
+      "id": "city",
+      "collection": "Player City",
+      "occupied_tiles": [
+        2,
+        2
+      ],
+      "model_dimensions": [
+        1.88,
+        1.518,
+        2.442
+      ],
+      "notes": "Settled city footprint"
+    },
+    {
+      "id": "headquarters",
+      "collection": "Alliance HQ",
+      "occupied_tiles": [
+        3,
+        3
+      ],
+      "model_dimensions": [
+        2.82,
+        2.575,
+        2.513
+      ],
+      "notes": "15 x 15 territory claim"
+    },
+    {
+      "id": "pillar",
+      "collection": "Alliance Pillar",
+      "occupied_tiles": [
+        1,
+        1
+      ],
+      "model_dimensions": [
+        0.94,
+        0.94,
+        1.971
+      ],
+      "notes": "7 x 7 territory claim"
+    },
+    {
+      "id": "fortress",
+      "collection": "Shared Fortress",
+      "occupied_tiles": [
+        6,
+        6
+      ],
+      "model_dimensions": [
+        5.64,
+        4.868,
+        3.225
+      ],
+      "notes": "Proposed 6 x 6 footprint, 60 x 60 siege reserve"
+    },
+    {
+      "id": "facility",
+      "collection": "Shared Facility",
+      "occupied_tiles": [
+        3,
+        3
+      ],
+      "model_dimensions": [
+        2.606,
+        2.82,
+        2.805
+      ],
+      "notes": "Working 3 x 3 footprint, 14 x 15 placement reference"
+    },
+    {
+      "id": "lahmi",
+      "collection": "Lahmi Rally Site",
+      "occupied_tiles": [
+        3,
+        3
+      ],
+      "model_dimensions": [
+        2.82,
+        2.683,
+        0.484
+      ],
+      "notes": "3 x 3 rally site, no territory claim"
+    },
+    {
+      "id": "timber",
+      "collection": "Alliance Timber Mill",
+      "occupied_tiles": [
+        2,
+        2
+      ],
+      "model_dimensions": [
+        1.88,
+        1.549,
+        1.384
+      ],
+      "notes": "2 x 2 resource site"
+    },
+    {
+      "id": "stone",
+      "collection": "Alliance Quarry",
+      "occupied_tiles": [
+        2,
+        2
+      ],
+      "model_dimensions": [
+        1.88,
+        1.535,
+        1.26
+      ],
+      "notes": "2 x 2 resource site"
+    },
+    {
+      "id": "iron",
+      "collection": "Alliance Iron Mine",
+      "occupied_tiles": [
+        2,
+        2
+      ],
+      "model_dimensions": [
+        1.88,
+        1.686,
+        0.969
+      ],
+      "notes": "2 x 2 resource site"
+    },
+    {
+      "id": "food",
+      "collection": "Alliance Farm",
+      "occupied_tiles": [
+        2,
+        2
+      ],
+      "model_dimensions": [
+        1.88,
+        1.571,
+        0.841
+      ],
+      "notes": "2 x 2 resource site"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "map_tiles": 1200,
+  "footprints": {
+    "hq": "3x3 -> 15x15",
+    "banner": "1x1 -> 7x7",
+    "city": "2x2"
+  },
+  "structures": [
+    {
+      "id": 1,
+      "x": 660,
+      "y": 810,
+      "kind": "hq",
+      "links": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "x": 730,
+      "y": 860,
+      "kind": "banner",
+      "links": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "x": 790,
+      "y": 920,
+      "kind": "banner",
+      "links": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": 4,
+      "x": 850,
+      "y": 990,
+      "kind": "banner",
+      "links": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": 5,
+      "x": 800,
+      "y": 1060,
+      "kind": "banner",
+      "links": [
+        3
+      ]
+    }
+  ],
+  "claimed_tiles": 1187
+}

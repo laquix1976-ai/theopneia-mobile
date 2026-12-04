@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Living Waters tree sorting check</title>
+<style>
+body{margin:24px;background:#202922;color:#efe4ce;font:16px system-ui}
+canvas{display:block;max-width:100%;height:auto}
+</style>
+<h1>Citizen and tree sorting check</h1>
+<canvas width="600" height="370"></canvas>
+<p id="result">Testing…</p>
+<script>
+const canvas = document.querySelector('canvas');
+const context = canvas.getContext('2d',{willReadFrequently:true});
+const tree = new Image();
+const anchor = __TREE_ANCHOR__;
+const sample = {x:300,y:248,kind:'tree'};
+const size = 266;
+const coat = '#f9be6a';
+const sprites = [
+ {x:193,y:238,kind:'tree'},
+ sample,
+ {x:414,y:245,kind:'tree'}
+];
+function citizen(actor) {
+ context.fillStyle = coat;
+ context.fillRect(actor.x-5,actor.y-86,10,78);
+ context.fillStyle = '#211e1b';
+ context.fillRect(actor.x-3,actor.y-8,6,8);
+}
+function draw(items) {
+ context.fillStyle = '#5b6e47';
+ context.fillRect(0,0,600,370);
+ context.strokeStyle = '#ae9974';
+ context.lineWidth = 42;
+ context.beginPath();
+ context.moveTo(0,282);context.quadraticCurveTo(220,232,600,260);context.stroke();
+ for (const actor of [...items].sort((a,b)=>a.y-b.y)) {
+  if (actor.kind==='tree') context.drawImage(tree,actor.x-anchor[0]*size,actor.y-anchor[1]*size,size,size);
+  else citizen(actor);
+ }
+}
+function pixel(x,y) { return Array.from(context.getImageData(x,y,1,1).data).join(','); }
+function verify(sample) {
+ const x=sample.x;
+ const before={x,y:sample.y-14,kind:'citizen'};
+ const after={x,y:sample.y+14,kind:'citizen'};
+ const expected='249,190,106,255';
+ draw([sample]);
+ const candidates=[];
+ for(let y=sample.y-67;y<sample.y-24;y++) {
+  const treeColor=pixel(x,y);
+  draw([]);
+  if(treeColor!==pixel(x,y)) candidates.push([y,treeColor]);
+  draw([sample]);
+ }
+ draw([before,sample]);
+ const behind=candidates.some(([y,treeColor])=>pixel(x,y)===treeColor);
+ draw([sample,after]);
+ const inFront=candidates.some(([y])=>pixel(x,y)===expected);
+ if(!behind || !inFront) throw new Error('Citizen/tree order did not change at the root anchor');
+}
+tree.onload=()=>{
+ try {
+  for (const sprite of sprites) verify(sprite);
+  document.querySelector('#result').textContent='PASS: all three citizen crossings changed draw order at the tree roots.';
+  if (location.hash==='#test') return;
+  const start=performance.now();
+  const update=(now)=>{
+   const fraction=(now-start)%7200/7200;
+   draw([...sprites,
+    {kind:'citizen',x:sample.x,y:sample.y+40*Math.sin(fraction*2*Math.PI)},
+    {kind:'citizen',x:193,y:238+36*Math.sin(fraction*2*Math.PI-1.1)},
+    {kind:'citizen',x:414,y:245+43*Math.sin(fraction*2*Math.PI-2.2)}]);
+   requestAnimationFrame(update);
+  };
+  requestAnimationFrame(update);
+ } catch (error) { document.querySelector('#result').textContent='FAIL: '+error.message; }
+};
+tree.onerror=()=>{document.querySelector('#result').textContent='FAIL: Tree sprite could not load.';};
+tree.src='data:image/png;base64,__TREE_DATA__';
+</script>
+

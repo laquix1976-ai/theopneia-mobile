@@ -1,0 +1,72 @@
+{
+  "size": 1200,
+  "map": "4x state map, 1,440,000 tiles",
+  "footprints": {
+    "city": "2x2",
+    "banner": "1x1 projecting 7x7",
+    "hq": "3x3 projecting 15x15",
+    "facility": "3x3"
+  },
+  "type_ids": {
+    "0": "void",
+    "1": "open ground",
+    "2": "landmark reservation",
+    "3": "facility plot",
+    "4": "castle reservation",
+    "5": "road corridor",
+    "6": "water"
+  },
+  "counts": {
+    "0": 28656,
+    "1": 1314872,
+    "2": 58576,
+    "3": 10560,
+    "4": 9409,
+    "5": 17927
+  },
+  "zones": [
+    {
+      "name": "core",
+      "x0": 552,
+      "x1": 648,
+      "y0": 552,
+      "y1": 648
+    },
+    {
+      "name": "inner",
+      "x0": 450,
+      "x1": 750,
+      "y0": 450,
+      "y1": 750
+    },
+    {
+      "name": "middle",
+      "x0": 300,
+      "x1": 900,
+      "y0": 300,
+      "y1": 900
+    },
+    {
+      "name": "outer",
+      "x0": 0,
+      "x1": 1200,
+      "y0": 0,
+      "y1": 1200
+    }
+  ],
+  "ring_zoom_multipliers": [
+    2.088,
+    2.524,
+    1.762,
+    2.306,
+    2.524
+  ],
+  "landmarks": 16,
+  "facilities": 44,
+  "castle": {
+    "x": 600,
+    "y": 600,
+    "reservation": 96,
+    "building": 12
+  }
+}
